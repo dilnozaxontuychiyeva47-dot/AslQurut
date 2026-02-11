@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asl Qurut — Rishtonning Haqiqiy Ta’mi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus+Jakarta+Sans', sans-serif;
+            background-color: #fcfaf7;
+            color: #2d3436;
+        }
+        .rishton-pattern {
+            background-image: url("https://www.transparenttextures.com/patterns/az-subtle.png");
+            background-color: #0c4271; /* Rishton Blue */
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #0c4271 0%, #1a73e8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Hero Section -->
+    <header class="relative min-h-[80vh] flex items-center justify-center overflow-hidden rishton-pattern py-10 px-4">
+        <div class="absolute inset-0 opacity-20">
+            <!-- Decorative SVG for traditional feel -->
+            <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <path d="M0 100 C 20 0 50 0 100 100 Z" fill="white"></path>
+            </svg>
+        </div>
+        
+        <div class="relative z-10 text-center max-w-lg">
+            <div class="mb-6 inline-block p-2 bg-white rounded-full shadow-2xl animate-float">
+                <img src="https://i.ibb.co/xtynS92R/317e6d094c0f.jpg" alt="Asl Qurut" class="w-32 h-32 md:w-48 md:h-48 object-cover rounded-full border-4 border-blue-100">
+            </div>
+            <h1 class="text-4xl md:text-6xl font-extrabold text-white mb-4 tracking-tight">
+                Asl Qurut
+            </h1>
+            <p class="text-blue-100 text-lg md:text-xl font-medium mb-8">
+                Haqiqiy Rishton ta’mi — Bolalikdagi o'sha lazzat!
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#buyurtma" class="bg-yellow-400 hover:bg-yellow-500 text-blue-900 font-bold py-4 px-8 rounded-2xl transition-all transform hover:scale-105 shadow-xl">
+                    Hoziroq Buyurtma Berish
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="py-16 px-6 max-w-4xl mx-auto -mt-10">
+        <div class="glass-card rounded-[3rem] p-8 md:p-12 shadow-2xl text-center">
+            <h2 class="text-3xl font-bold gradient-text mb-6">Mahsulot Haqida</h2>
+            <p class="text-gray-600 leading-relaxed text-lg mb-8">
+                <span class="font-bold text-blue-900 text-xl">Asl Qurut</span> — an’anaviy usulda tayyorlangan, <span class="text-blue-600 font-semibold">100% tabiiy</span> va qo‘shimchasiz milliy mahsulotdir. Har bir dona qurutimiz sifatli sutdan tayyorlanadi va quyosh nuri ostida tabiiy usulda quritiladi.
+            </p>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="flex flex-col items-center">
+                    <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center text-blue-600 mb-3 text-2xl">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <span class="text-sm font-semibold">100% Tabiiy</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center text-blue-600 mb-3 text-2xl">
+                        <i class="fas fa-flask-vial"></i>
+                    </div>
+                    <span class="text-sm font-semibold">Kimyosiz</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center text-blue-600 mb-3 text-2xl">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <span class="text-sm font-semibold">An’anaviy</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center text-blue-600 mb-3 text-2xl">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <span class="text-sm font-semibold">Halal</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">Nega aynan Asl Qurut?</h2>
+            
+            <div class="space-y-6">
+                <div class="flex items-start gap-4 p-6 bg-gray-50 rounded-3xl border border-gray-100 transition-hover hover:border-blue-200">
+                    <div class="flex-shrink-0 w-12 h-12 bg-green-500 rounded-full flex items-center justify-center text-white">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-xl mb-1 text-blue-900">Tabiiy Tarkib</h3>
+                        <p class="text-gray-500">Hech qanday sun'iy tatlandirgichlar yoki konserva qo'shilmagan.</p>
+                    </div>
+                </div>
+                
+                <div class="flex items-start gap-4 p-6 bg-gray-50 rounded-3xl border border-gray-100 transition-hover hover:border-blue-200">
+                    <div class="flex-shrink-0 w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white">
+                        <i class="fas fa-location-dot"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-xl mb-1 text-blue-900">Rishton Hududi</h3>
+                        <p class="text-gray-500">Farg'ona vodiysining eng sara sut mahsulotlaridan tayyorlanadi.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-4 p-6 bg-gray-50 rounded-3xl border border-gray-100 transition-hover hover:border-blue-200">
+                    <div class="flex-shrink-0 w-12 h-12 bg-orange-400 rounded-full flex items-center justify-center text-white">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-xl mb-1 text-blue-900">Sifat va Ishonch</h3>
+                        <p class="text-gray-500">Asl Qurut — bu shunchaki mahsulot emas, bu an’ana va ishonch ramzi.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Details Card -->
+    <section class="py-10 px-6">
+        <div class="max-w-md mx-auto bg-blue-900 rounded-[2.5rem] p-8 text-white shadow-2xl">
+            <div class="flex items-center gap-4 mb-6">
+                <i class="fas fa-info-circle text-2xl text-yellow-400"></i>
+                <h3 class="text-xl font-bold">Ma'lumotlar</h3>
+            </div>
+            
+            <ul class="space-y-4">
+                <li class="flex justify-between border-b border-blue-800 pb-2">
+                    <span class="text-blue-300">Saqlash</span>
+                    <span class="font-medium text-right text-sm">Salqin va quruq joyda</span>
+                </li>
+                <li class="flex justify-between border-b border-blue-800 pb-2">
+                    <span class="text-blue-300">Ishlab chiqarilgan</span>
+                    <span class="font-medium text-right text-sm">Farg‘ona, Rishton t.</span>
+                </li>
+                <li class="flex justify-between border-b border-blue-800 pb-2">
+                    <span class="text-blue-300">Vazni</span>
+                    <span class="font-medium">Qadoqda ko'rsatilgan</span>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Contact & Orders -->
+    <section id="buyurtma" class="py-20 px-6 text-center bg-gray-50">
+        <h2 class="text-3xl font-bold mb-4">Buyurtma berish</h2>
+        <p class="text-gray-500 mb-10">Biz bilan bog'laning va eng sara qurutlarni eshigingizgacha yetkazamiz!</p>
+        
+        <div class="flex flex-col gap-4 max-w-sm mx-auto">
+            <a href="tel:+9989995319460" class="flex items-center justify-center gap-3 bg-white border-2 border-blue-600 text-blue-600 font-bold py-5 rounded-3xl hover:bg-blue-600 hover:text-white transition-all shadow-lg">
+                <i class="fas fa-phone-alt"></i> +998 99 953 19 460
+            </a>
+            <a href="https://t.me/hasanboyev97" target="_blank" class="flex items-center justify-center gap-3 bg-[#0088cc] text-white font-bold py-5 rounded-3xl hover:opacity-90 transition-all shadow-lg">
+                <i class="fab fa-telegram-plane"></i> @hasanboyev97 bilan bog'lanish
+            </a>
+        </div>
+        
+        <div class="mt-12 text-gray-400 text-sm">
+            <p><i class="fas fa-map-marker-alt mr-2 text-red-400"></i> Farg‘ona viloyati, Rishton tumani</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 text-center border-t border-gray-100">
+        <p class="text-gray-400">&copy; 2024 Asl Qurut. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+    <!-- Simple Scroll Reveal Effect -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
